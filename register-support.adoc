@@ -7,7 +7,7 @@ summary: NetAppテクニカルサポートでサポートケースを開く前�
 = NetAppサポートへの登録
 :allow-uri-read: 
 :icons: font
-:imagesdir: ./media/
+:imagesdir: https://docs.netapp.com/us-en/workload-family/media/
 
 
 [role="lead"]
@@ -55,7 +55,7 @@ NSS アカウントをお持ちの NetApp のお客様は、NetApp Console か�
 「リソース」ページには、お客様のアカウントがサポート対象として登録されていることが表示されます。
 
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-support-registration.png["アカウントのシリアル番号と緑色のチェックボックス、および「サポートに登録済み」というテキストが表示されたスクリーンショット。"]
+image:screenshot-support-registration.png["アカウントのシリアル番号と緑色のチェックボックス、および「サポートに登録済み」というテキストが表示されたスクリーンショット。"]
 
 +
 他のNetApp Console ユーザーが NetApp Support Site アカウントを NetApp Console ログインに関連付けていない場合、同じサポート登録ステータスは表示されません。ただし、これはお客様の NetApp アカウントがサポート対象として登録されていないことを意味するわけではありません。アカウント内の少なくとも1人のユーザーがこれらの手順を完了していれば、アカウントは登録済みです。
@@ -93,7 +93,7 @@ NetAppを初めてご利用になる方で、NSSアカウントをお持ちで�
 
 . サポートリソースページからアカウントIDのシリアル番号をご確認ください。
 +
-image:https://raw.githubusercontent.com/NetAppDocs/workload-family/main/media/screenshot-serial-number.png["ヘルプメニューのスクリーンショット。「サポート」が最初のオプションとして表示されています。"]
+image:screenshot-serial-number.png["ヘルプメニューのスクリーンショット。「サポート」が最初のオプションとして表示されています。"]
 
 .  https://register.netapp.com["NetAppのサポート登録サイト"^]に移動し、*登録済みの NetApp のお客様ではありません*を選択します。
 . 必須項目（赤いアスタリスクが付いている項目）を入力してください。
